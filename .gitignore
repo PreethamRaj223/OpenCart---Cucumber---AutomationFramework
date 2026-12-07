@@ -1,0 +1,6 @@
+target/
+.classpath
+.projecy
+.settings/
+*.log
+src/test/java/Drivers/*.exe
